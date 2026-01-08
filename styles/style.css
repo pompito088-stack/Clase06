@@ -4,11 +4,37 @@
 }
 
 div,nav,h1,p,a,span{
-    border: 10px solid var(--main-color);
+    border: 5px solid var(--main-color);
     background-color: var(--secondary-color);
     width: 200px;
     margin: 2px;
 }
-.hidenn:hover{
+.ra{
+    border-radius: 10px;
+    text-align: center;
+    border: 5px dotted var(--main-color);
+    box-shadow: inset 5px 5px 10px rgba(255, 162, 0, 0.93);
+}
+h1{
+    text-align: center;
+}
+.x:hover{
     display: none;
+}
+p{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+.element{
+    width: 500px;
+    height: 200px;
+    background-image: 
+    linear-gradient(to right, rgb(255 0 0/ 50%), black),
+    url("https://i.ytimg.com/vi_webp/gLGyy7E7n_s/mqdefault.webp");
+    background-size: auto, contain;
+    background-position: 0 0, center;
+    background-repeat: repeat, no-repeat;
+    border: 5px solid black;
 }
