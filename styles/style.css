@@ -1,0 +1,14 @@
+:root{
+    --main-color: orange;
+    --secondary-color: bisque;
+}
+
+div,nav,h1,p,a,span{
+    border: 10px solid var(--main-color);
+    background-color: var(--secondary-color);
+    width: 200px;
+    margin: 2px;
+}
+.hidenn:hover{
+    display: none;
+}
